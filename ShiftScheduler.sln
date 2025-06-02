@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShiftScheduler.Domain", "ShiftScheduler.Domain\ShiftScheduler.Domain.csproj", "{D668E444-B6BF-4603-99B6-65896666EB29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShiftScheduler.Application", "ShiftScheduler.Application\ShiftScheduler.Application.csproj", "{22A48FE3-F0E0-4239-9E9A-A0E065188B3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShiftScheduler.Infrastructure", "ShiftScheduler.Infrastructure\ShiftScheduler.Infrastructure.csproj", "{95F31CB3-111C-46B4-8FEF-C9D3EEE79032}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShiftScheduler.ConsoleApp", "ShiftScheduler.ConsoleApp\ShiftScheduler.ConsoleApp.csproj", "{5ADFDCFA-9D96-4110-A9F5-7869ABC16AA0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D668E444-B6BF-4603-99B6-65896666EB29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D668E444-B6BF-4603-99B6-65896666EB29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D668E444-B6BF-4603-99B6-65896666EB29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D668E444-B6BF-4603-99B6-65896666EB29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22A48FE3-F0E0-4239-9E9A-A0E065188B3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22A48FE3-F0E0-4239-9E9A-A0E065188B3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22A48FE3-F0E0-4239-9E9A-A0E065188B3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22A48FE3-F0E0-4239-9E9A-A0E065188B3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95F31CB3-111C-46B4-8FEF-C9D3EEE79032}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95F31CB3-111C-46B4-8FEF-C9D3EEE79032}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95F31CB3-111C-46B4-8FEF-C9D3EEE79032}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95F31CB3-111C-46B4-8FEF-C9D3EEE79032}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5ADFDCFA-9D96-4110-A9F5-7869ABC16AA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5ADFDCFA-9D96-4110-A9F5-7869ABC16AA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5ADFDCFA-9D96-4110-A9F5-7869ABC16AA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5ADFDCFA-9D96-4110-A9F5-7869ABC16AA0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
