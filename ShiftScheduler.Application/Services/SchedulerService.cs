@@ -5,10 +5,10 @@ namespace ShiftScheduler.Application.Services;
 
 public class SchedulerService : ISchedulerService
 {
-    private readonly List<Operator> _operators;
+    private readonly List<Employee> _operators;
     private readonly List<Shift> _shifts;
 
-    public SchedulerService(List<Operator> operators, List<Shift> shifts)
+    public SchedulerService(List<Employee> operators, List<Shift> shifts)
     {
         _operators = operators;
         _shifts = shifts;

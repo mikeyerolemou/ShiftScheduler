@@ -4,7 +4,7 @@ namespace ShiftScheduler.Application.Scheduling;
 
 public class ScheduleBuilder
 {
-    private readonly List<Operator> _operators;
+    private readonly List<Employee> _operators;
     private readonly List<Shift> _shifts;
     private readonly DateOnly _startDate;
     private readonly DateOnly _endDate;
@@ -12,7 +12,7 @@ public class ScheduleBuilder
     private readonly List<ShiftAssignment> _assignments = new();
 
     public ScheduleBuilder(
-        List<Operator> operators,
+        List<Employee> operators,
         List<Shift> shifts,
         DateOnly startDate,
         DateOnly endDate)

@@ -2,5 +2,5 @@
 
 public class ScheduleResult
 {
-    public Dictionary<DateOnly, List<(Shift Shift, Operator Operator)>> DailyAssignments  { get; set; } = new();
+    public Dictionary<DateOnly, List<(Shift Shift, Employee Operator)>> DailyAssignments  { get; set; } = new();
 }
